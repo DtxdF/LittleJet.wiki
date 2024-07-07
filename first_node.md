@@ -237,7 +237,7 @@ What we may want is to enable the `appjail` rc script so that the jails start at
 sysrc appjail_enable="YES"
 ```
 
-## Configuring port porwarding & pf(4)
+## Configuring port forwarding & pf(4)
 
 The mandatory parts for the project we will test are the `pf.conf(5)` configuration file and port forwarding.
 
