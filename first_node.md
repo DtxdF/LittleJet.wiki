@@ -58,7 +58,7 @@ You can choose a real hardware, but I prefer [BMD](https://github.com/yuichiro-n
     
     ```
     vm vm001 {
-        boot = no;
+        boot = yes;
         memory = 1G;
         ncpu = 4;
         iso = ${isopath}/FreeBSD-14.1-RELEASE-amd64-disc1.iso;
